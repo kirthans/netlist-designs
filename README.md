@@ -10,6 +10,7 @@ netlist-repo/
 ├── iscas85/                 ISCAS'85 (and ISCAS'89) benchmarks
 ├── itc99/                   ITC'99 "bNN" benchmarks
 ├── ispd2012/                ISPD 2012 discrete cell sizing contest
+├── SOURCES.md               upstream URLs and archive checksums
 └── fetch.sh                 re-downloads the full upstream archives
 ```
 
@@ -63,7 +64,7 @@ Redundant upstream material that is excluded:
 - `itc99/*.tar.gz` and `itc99/edif/`
 - `iscas85/PLA/` (large truth-table files)
 
-Run `./fetch.sh` to download the complete original archives into `_upstream/`. It verifies each file against the upstream URLs and sha256 checksums listed in the script.
+Run `./fetch.sh` to download the complete original archives into `_upstream/`. It verifies each file against the checksums in `SOURCES.md`.
 
 ## Large files
 
