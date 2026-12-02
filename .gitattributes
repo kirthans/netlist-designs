@@ -1,0 +1,2 @@
+ispd2012/leon3mp_*/*.v filter=lfs diff=lfs merge=lfs -text
+ispd2012/netcard_*/*.v filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,6 @@
+# Redundant/bulky upstream material; restore with ./fetch.sh --all
+itc99/itc99-poli2/
+itc99/*.tar.gz
+itc99/edif/
+iscas85/PLA/
+_upstream/
